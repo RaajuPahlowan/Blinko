@@ -1,0 +1,516 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		000000000000000000000019 /* Models/Shared.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000003 /* Models/Shared.swift */; };
+		00000000000000000000001A /* Views/Eyes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000006 /* Views/Eyes.swift */; };
+		00000000000000000000001B /* Widget/BlinkoWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000000A /* Widget/BlinkoWidget.swift */; };
+		000000000000000000000023 /* BlinkoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000001 /* BlinkoApp.swift */; };
+		000000000000000000000024 /* Models/Preferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000002 /* Models/Preferences.swift */; };
+		000000000000000000000025 /* Models/Shared.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000003 /* Models/Shared.swift */; };
+		000000000000000000000026 /* Engine/EyePhysicsEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000004 /* Engine/EyePhysicsEngine.swift */; };
+		000000000000000000000027 /* Windowing/OverlayManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000005 /* Windowing/OverlayManager.swift */; };
+		000000000000000000000028 /* Views/Eyes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000006 /* Views/Eyes.swift */; };
+		000000000000000000000029 /* Views/SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000007 /* Views/SettingsView.swift */; };
+		00000000000000000000002A /* Features/IslandUtilities.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000008 /* Features/IslandUtilities.swift */; };
+		00000000000000000000002B /* Features/UtilityPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000009 /* Features/UtilityPanel.swift */; };
+		000000000000000000000033 /* BlinkoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000001 /* BlinkoApp.swift */; };
+		000000000000000000000034 /* Models/Preferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000002 /* Models/Preferences.swift */; };
+		000000000000000000000035 /* Models/Shared.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000003 /* Models/Shared.swift */; };
+		000000000000000000000036 /* Engine/EyePhysicsEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000004 /* Engine/EyePhysicsEngine.swift */; };
+		000000000000000000000037 /* Windowing/OverlayManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000005 /* Windowing/OverlayManager.swift */; };
+		000000000000000000000038 /* Views/Eyes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000006 /* Views/Eyes.swift */; };
+		000000000000000000000039 /* Views/SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000007 /* Views/SettingsView.swift */; };
+		00000000000000000000003A /* Features/IslandUtilities.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000008 /* Features/IslandUtilities.swift */; };
+		00000000000000000000003B /* Features/UtilityPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000009 /* Features/UtilityPanel.swift */; };
+		000000000000000000000041 /* BlinkoWidget.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 000000000000000000000012 /* BlinkoWidget.appex */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		00000000000000000000003F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 000000000000000000000018 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 000000000000000000000022;
+			remoteInfo = BlinkoWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		000000000000000000000042 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				000000000000000000000041 /* BlinkoWidget.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		000000000000000000000001 /* BlinkoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlinkoApp.swift; sourceTree = "<group>"; };
+		000000000000000000000002 /* Models/Preferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/Preferences.swift; sourceTree = "<group>"; };
+		000000000000000000000003 /* Models/Shared.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/Shared.swift; sourceTree = "<group>"; };
+		000000000000000000000004 /* Engine/EyePhysicsEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Engine/EyePhysicsEngine.swift; sourceTree = "<group>"; };
+		000000000000000000000005 /* Windowing/OverlayManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Windowing/OverlayManager.swift; sourceTree = "<group>"; };
+		000000000000000000000006 /* Views/Eyes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/Eyes.swift; sourceTree = "<group>"; };
+		000000000000000000000007 /* Views/SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/SettingsView.swift; sourceTree = "<group>"; };
+		000000000000000000000008 /* Features/IslandUtilities.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/IslandUtilities.swift; sourceTree = "<group>"; };
+		000000000000000000000009 /* Features/UtilityPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/UtilityPanel.swift; sourceTree = "<group>"; };
+		00000000000000000000000A /* Widget/BlinkoWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Widget/BlinkoWidget.swift; sourceTree = "<group>"; };
+		00000000000000000000000B /* Config/App-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Config/App-Info.plist"; sourceTree = "<group>"; };
+		00000000000000000000000C /* Config/App.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Config/App.entitlements; sourceTree = "<group>"; };
+		00000000000000000000000D /* Config/Standalone.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Config/Standalone.entitlements; sourceTree = "<group>"; };
+		00000000000000000000000E /* Config/Widget-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Config/Widget-Info.plist"; sourceTree = "<group>"; };
+		00000000000000000000000F /* Config/Widget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Config/Widget.entitlements; sourceTree = "<group>"; };
+		000000000000000000000010 /* Blinko.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = Blinko.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000011 /* BlinkoFull.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = BlinkoFull.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000012 /* BlinkoWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; path = BlinkoWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		00000000000000000000001D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00000000000000000000002D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00000000000000000000003D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		000000000000000000000013 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000010 /* Blinko.app */,
+				000000000000000000000011 /* BlinkoFull.app */,
+				000000000000000000000012 /* BlinkoWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		000000000000000000000014 = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000001 /* BlinkoApp.swift */,
+				000000000000000000000002 /* Models/Preferences.swift */,
+				000000000000000000000003 /* Models/Shared.swift */,
+				000000000000000000000004 /* Engine/EyePhysicsEngine.swift */,
+				000000000000000000000005 /* Windowing/OverlayManager.swift */,
+				000000000000000000000006 /* Views/Eyes.swift */,
+				000000000000000000000007 /* Views/SettingsView.swift */,
+				000000000000000000000008 /* Features/IslandUtilities.swift */,
+				000000000000000000000009 /* Features/UtilityPanel.swift */,
+				00000000000000000000000A /* Widget/BlinkoWidget.swift */,
+				00000000000000000000000B /* Config/App-Info.plist */,
+				00000000000000000000000C /* Config/App.entitlements */,
+				00000000000000000000000D /* Config/Standalone.entitlements */,
+				00000000000000000000000E /* Config/Widget-Info.plist */,
+				00000000000000000000000F /* Config/Widget.entitlements */,
+				000000000000000000000013 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		000000000000000000000022 /* BlinkoWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000021 /* Build configuration list for PBXNativeTarget "BlinkoWidget" */;
+			buildPhases = (
+				00000000000000000000001C /* Sources */,
+				00000000000000000000001D /* Frameworks */,
+				00000000000000000000001E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BlinkoWidget;
+			productName = BlinkoWidget;
+			productReference = 000000000000000000000012 /* BlinkoWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		000000000000000000000032 /* Blinko */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000031 /* Build configuration list for PBXNativeTarget "Blinko" */;
+			buildPhases = (
+				00000000000000000000002C /* Sources */,
+				00000000000000000000002D /* Frameworks */,
+				00000000000000000000002E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Blinko;
+			productName = Blinko;
+			productReference = 000000000000000000000010 /* Blinko.app */;
+			productType = "com.apple.product-type.application";
+		};
+		000000000000000000000046 /* BlinkoFull */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000045 /* Build configuration list for PBXNativeTarget "BlinkoFull" */;
+			buildPhases = (
+				00000000000000000000003C /* Sources */,
+				00000000000000000000003D /* Frameworks */,
+				00000000000000000000003E /* Resources */,
+				000000000000000000000042 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				000000000000000000000040 /* PBXTargetDependency */,
+			);
+			name = BlinkoFull;
+			productName = BlinkoFull;
+			productReference = 000000000000000000000011 /* BlinkoFull.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		000000000000000000000018 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 000000000000000000000017 /* Build configuration list for PBXProject "Blinko" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 000000000000000000000014;
+			productRefGroup = 000000000000000000000013 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				000000000000000000000032 /* Blinko */,
+				000000000000000000000046 /* BlinkoFull */,
+				000000000000000000000022 /* BlinkoWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		00000000000000000000001E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00000000000000000000002E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00000000000000000000003E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		00000000000000000000001C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000019 /* Models/Shared.swift in Sources */,
+				00000000000000000000001A /* Views/Eyes.swift in Sources */,
+				00000000000000000000001B /* Widget/BlinkoWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00000000000000000000002C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000023 /* BlinkoApp.swift in Sources */,
+				000000000000000000000024 /* Models/Preferences.swift in Sources */,
+				000000000000000000000025 /* Models/Shared.swift in Sources */,
+				000000000000000000000026 /* Engine/EyePhysicsEngine.swift in Sources */,
+				000000000000000000000027 /* Windowing/OverlayManager.swift in Sources */,
+				000000000000000000000028 /* Views/Eyes.swift in Sources */,
+				000000000000000000000029 /* Views/SettingsView.swift in Sources */,
+				00000000000000000000002A /* Features/IslandUtilities.swift in Sources */,
+				00000000000000000000002B /* Features/UtilityPanel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00000000000000000000003C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000033 /* BlinkoApp.swift in Sources */,
+				000000000000000000000034 /* Models/Preferences.swift in Sources */,
+				000000000000000000000035 /* Models/Shared.swift in Sources */,
+				000000000000000000000036 /* Engine/EyePhysicsEngine.swift in Sources */,
+				000000000000000000000037 /* Windowing/OverlayManager.swift in Sources */,
+				000000000000000000000038 /* Views/Eyes.swift in Sources */,
+				000000000000000000000039 /* Views/SettingsView.swift in Sources */,
+				00000000000000000000003A /* Features/IslandUtilities.swift in Sources */,
+				00000000000000000000003B /* Features/UtilityPanel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		000000000000000000000040 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 000000000000000000000022 /* BlinkoWidget */;
+			targetProxy = 00000000000000000000003F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		000000000000000000000015 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				SDKROOT = macosx;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		000000000000000000000016 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				SDKROOT = macosx;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		00000000000000000000001F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Config/Widget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/Widget-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourname.blinko.full.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = BLINKO_WIDGETS;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		000000000000000000000020 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Config/Widget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/Widget-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourname.blinko.full.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = BLINKO_WIDGETS;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		00000000000000000000002F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/Standalone.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=macosx*]" = 987YV8SB73;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/App-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourname.blinko;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SKIP_INSTALL = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		000000000000000000000030 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/Standalone.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=macosx*]" = 987YV8SB73;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/App-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourname.blinko;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SKIP_INSTALL = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		000000000000000000000043 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/App.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/App-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourname.blinko.full;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SKIP_INSTALL = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = BLINKO_WIDGETS;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		000000000000000000000044 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/App.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/App-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourname.blinko.full;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SKIP_INSTALL = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = BLINKO_WIDGETS;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		000000000000000000000017 /* Build configuration list for PBXProject "Blinko" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000015 /* Debug */,
+				000000000000000000000016 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000021 /* Build configuration list for PBXNativeTarget "BlinkoWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00000000000000000000001F /* Debug */,
+				000000000000000000000020 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000031 /* Build configuration list for PBXNativeTarget "Blinko" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00000000000000000000002F /* Debug */,
+				000000000000000000000030 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000045 /* Build configuration list for PBXNativeTarget "BlinkoFull" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000043 /* Debug */,
+				000000000000000000000044 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 000000000000000000000018 /* Project object */;
+}
