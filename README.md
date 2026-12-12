@@ -244,5 +244,3 @@ Before shipping, check:
 9. Validate signing/notarization and installation on another Mac; separately configure and test the widget edition.
 
 Still planned: universal Now Playing metadata, audio-reactive eyes, AirPods battery, CPU/memory HUD, automatic meeting alerts, automatic screen-sharing detection, Windows file transfer, a global hide hotkey, Liquid Glass materials, and signed updates. A full activity priority queue is also future work. Existing GooglyNotch settings are not migrated automatically.
-
-Inspired by the [Veylit Dynamic Island project](https://dev.to/codesavan/how-i-built-a-free-dynamic-island-for-the-mac-in-swift-with-no-xcode-project-m8c). This implementation extends the supplied GooglyNotch source; no Veylit source was copied. No repository license has been assumed.
